@@ -1,0 +1,366 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\dtos\\usermanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\dtos\\usermanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\dtos\\blogdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\dtos\\blogdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\models\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\models\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\services\\blogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\services\\blogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\controllers\\usermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\controllers\\usermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|c:\\users\\admin\\source\\repos\\blog management system-backend\\blog management system-backend\\services\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB90439-A14F-4BEC-BC50-A6C49042CEFE}|Blog Management System-Backend\\Blog Management System-Backend.csproj|solutionrelative:blog management system-backend\\services\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\appsettings.json",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\appsettings.json",
+              "RelativeToolTip": "Blog Management System-Backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T08:03:39.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BlogService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\BlogService.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Services\\BlogService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\BlogService.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Services\\BlogService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwBcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:25:24.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Program.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Program.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:17:36.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserManagementDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\DTOs\\UserManagementDtos.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\DTOs\\UserManagementDtos.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\DTOs\\UserManagementDtos.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\DTOs\\UserManagementDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:21:49.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\User.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:18:34.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\Author.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:19:40.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Blog.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\Blog.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Models\\Blog.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\Blog.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Models\\Blog.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:19:17.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Provider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\Provider.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Models\\Provider.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Models\\Provider.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Models\\Provider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:20:14.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwBUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:20:54.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAcwNgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:49:28.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlogDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\DTOs\\BlogDtos.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\DTOs\\BlogDtos.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\DTOs\\BlogDtos.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\DTOs\\BlogDtos.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAywBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:21:24.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAlwBIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:50:26.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\AuthService.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Services\\AuthService.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAYwCQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:23:59.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:57:34.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\IUserService.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:25:59.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\UserService.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Services\\UserService.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAwwBIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:26:25.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwEAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:22:36.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserManagementController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\UserManagementController.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Controllers\\UserManagementController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Controllers\\UserManagementController.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Controllers\\UserManagementController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:51:18.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:23:30.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Common\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Common\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Common\\ApiResponse.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Common\\ApiResponse.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:59:47.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBlogService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\IBlogService.cs",
+              "RelativeDocumentMoniker": "Blog Management System-Backend\\Services\\IBlogService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Blog Management System-Backend\\Blog Management System-Backend\\Services\\IBlogService.cs",
+              "RelativeToolTip": "Blog Management System-Backend\\Services\\IBlogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:24:41.605Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
